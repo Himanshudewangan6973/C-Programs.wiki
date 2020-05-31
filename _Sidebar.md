@@ -1,4 +1,7 @@
-**Wiki**
+### **Wiki**
+***
+![C_Programming](https://udemy-images.udemy.com/course/750x422/700012_a499_9.jpg)
+***
 * [Array](https://github.com/Himanshudewangan6973/C-Programs/tree/master/Array)
 * [Basic Program](https://github.com/Himanshudewangan6973/C-Programs/tree/master/Basic%20Program)
 * [Conditional operator](https://github.com/Himanshudewangan6973/C-Programs/tree/master/Conditional%20operator)
